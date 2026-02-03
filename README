@@ -1,0 +1,5 @@
+User dockerfile to build ROS2 Humble compiled from source code on top of an ubunty:jammy image.
+Dockerfile is provided: 
+
+On Mac, XQuartz needs to downloaded and the host machine needs to be added to the hosts allowed:
+                  xhost +127.0.0.1
